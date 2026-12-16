@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter as Routes, Route, Link } from 'react-router-dom';
 import AdminPage from './AdminPage';
 import UserShopPage from './UserShopPage';
 import OrderTrackingPage from './OrderTrackingPage';
